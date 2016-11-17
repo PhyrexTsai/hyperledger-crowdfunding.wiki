@@ -1,5 +1,3 @@
-Welcome to the hyperledger-crowdfounding wiki!
-
 ## TODO
 
 - Write README.md
